@@ -1,0 +1,3 @@
+
+#1 Suarez Lazo Patricio Josue (lista 34) | a=4 b=22 c=26 niveles=4 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#2 Suarez Lazo Patricio Josue (lista 34) | a=4 b=22 c=26 niveles=4 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
