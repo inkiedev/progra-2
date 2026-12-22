@@ -1,0 +1,15 @@
+
+#1 Juan Antonio Ortega Renteria (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#2 Juan Antonio Ortega Renteria (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#3 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#4 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#5 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#6 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#7 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#8 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#9 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#10 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#11 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#12 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#13 Juan Ortega (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#14 Juan Antonio Ortega Renteria (lista 26) | a=30 b=30 c=16 niveles=4 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
