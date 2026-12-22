@@ -1,0 +1,4 @@
+
+#1 Victoria Carpio (lista 6) | a=22 b=22 c=14 niveles=5 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=correcto | 7.0 de 10
+#2 Victoria Carpio (lista 6) | a=22 b=22 c=14 niveles=5 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#3 Victoria Carpio (lista 6) | a=22 b=22 c=14 niveles=5 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
