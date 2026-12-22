@@ -1,0 +1,7 @@
+
+#1 Verdugo Guiracocha Leslie Abigail (lista 36) | a=7 b=22 c=29 niveles=5 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#2 Verdugo Guiracocha Leslie Abigail (lista 36) | a=7 b=22 c=29 niveles=5 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#3 Verdugo Guiracocha Leslie Abigail (lista 36) | a=7 b=22 c=29 niveles=5 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#4 Verdugo Guiracocha Leslie Abigail (lista 36) | a=7 b=22 c=29 niveles=5 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#5 Verdugo Guiracocha Leslie Abigail (lista 36) | a=7 b=22 c=29 niveles=5 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#6 Verdugo Guiracocha Leslie Abigail (lista 36) | a=7 b=22 c=29 niveles=5 postorden=Diego pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
