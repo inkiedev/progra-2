@@ -1,0 +1,7 @@
+
+#1 Cristopher Eduardo Gutierrez Sacta (lista 13) | a=8 b=18 c=26 niveles=5 postorden=Belen pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#2 Cristopher Gutierrez (lista 13) | a=8 b=18 c=26 niveles=5 postorden=Belen pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#3 Cristopher Gutierrez (lista 13) | a=8 b=18 c=26 niveles=5 postorden=Belen pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#4 Cristopher Gutierrez (lista 13) | a=8 b=18 c=26 niveles=5 postorden=Belen pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#5 Cristopher Gutierrez (lista 13) | a=8 b=18 c=26 niveles=5 postorden=Belen pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#6 Cristopher Gutierrez (lista 13) | a=8 b=18 c=26 niveles=5 postorden=Belen pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
