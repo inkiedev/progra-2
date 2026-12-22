@@ -1,0 +1,25 @@
+
+#1 Geovanny Cajamarca (lista 2) | a=9 b=14 c=23 niveles=4 postorden=Karen pasos=2 | analisis 2 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.0 de 10
+#2 Geovanny Cajamarca (lista 2) | a=9 b=14 c=23 niveles=4 postorden=Karen pasos=2 | analisis 2 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.0 de 10
+#3 Geovanny Cajamarca (lista 2) | a=18 b=14 c=23 niveles=4 postorden=Karen pasos=2 | analisis 2 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.0 de 10
+#4 Geovanny Cajamarca (lista 2) | a=27 b=14 c=23 niveles=4 postorden=Karen pasos=2 | analisis 3 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#5 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=2 | analisis 5 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.5 de 10
+#6 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#7 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#8 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#9 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#10 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#11 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#12 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#13 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#14 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#15 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#16 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#17 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#18 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#19 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#20 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#21 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#22 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#23 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#24 Geovanny Cajamarca (lista 2) | a=27 b=27 c=18 niveles=4 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
