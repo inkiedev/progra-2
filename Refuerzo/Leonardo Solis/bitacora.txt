@@ -1,0 +1,4 @@
+
+#1 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#2 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#3 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
