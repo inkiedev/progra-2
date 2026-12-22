@@ -1,0 +1,18 @@
+
+#1 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=6 postorden=Sofia pasos=3 | analisis 4 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.0 de 10
+#2 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Sofia pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#3 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Carla pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#4 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Tomas pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#5 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Belen pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#6 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Hugo pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#7 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Renata pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#8 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Valeria pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#9 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Gabriela pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#10 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#11 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#12 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#13 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#14 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#15 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#16 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#17 Cajas Avila David Sebastian (lista 3) | a=5 b=22 c=27 niveles=4 postorden=Nadia pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
