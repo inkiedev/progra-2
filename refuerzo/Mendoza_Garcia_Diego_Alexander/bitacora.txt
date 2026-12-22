@@ -1,0 +1,6 @@
+
+#1 Alexander Mendoza (lista 22) | a=4 b=20 c=24 niveles=4 postorden=Jorge pasos=4 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#2 Alexander Mendoza (lista 22) | a=4 b=20 c=24 niveles=4 postorden=Jorge pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#3 Alexander Mendoza (lista 22) | a=4 b=20 c=24 niveles=4 postorden=Jorge pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#4 Alexander Mendoza (lista 22) | a=4 b=20 c=24 niveles=4 postorden=Jorge pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#5 Alexander Mendoza (lista 22) | a=4 b=20 c=24 niveles=4 postorden=Jorge pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
