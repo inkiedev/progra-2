@@ -1,0 +1,19 @@
+
+#1 Kevin Lalvay (lista 16) | a=29 b=17 c=28 niveles=6 postorden=Ines pasos=3 | analisis 2 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 1.0 de 10
+#2 Kevin Lalvay (lista 16) | a=29 b=17 c=28 niveles=6 postorden=Ines pasos=2 | analisis 2 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 1.0 de 10
+#3 Kevin Lalvay (lista 16) | a=29 b=17 c=28 niveles=6 postorden=Ines pasos=4 | analisis 3 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 1.5 de 10
+#4 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#5 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#6 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#7 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#8 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6
+#9 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6
+#10 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6
+#11 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6
+#12 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6
+#13 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#14 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#15 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#16 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#17 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#18 Kevin Lalvay (lista 16) | a=8 b=21 c=29 niveles=6 postorden=Ines pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
