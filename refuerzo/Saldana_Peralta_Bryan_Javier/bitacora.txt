@@ -1,0 +1,3 @@
+
+#1 Saldana Peralta Bryan Javier (lista 31) | a=8 b=22 c=30 niveles=5 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
+#2 Saldana Peralta Bryan Javier (lista 31) | a=8 b=22 c=30 niveles=5 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
