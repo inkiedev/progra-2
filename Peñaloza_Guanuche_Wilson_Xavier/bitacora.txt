@@ -1,0 +1,22 @@
+
+#1 Xavier Penaloza (lista 27) | a=3 b=15 c=3 niveles=5 postorden=Karen pasos=4 | analisis 4 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.0 de 10
+#2 Xavier Penaloza (lista 27) | a=3 b=15 c=15 niveles=5 postorden=Karen pasos=3 | analisis 5 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.5 de 10
+#3 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#4 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#5 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#6 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#7 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#8 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#9 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#10 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#11 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#12 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6
+#13 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#14 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#15 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#16 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#17 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#18 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#19 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#20 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#21 Xavier Penaloza (lista 27) | a=3 b=15 c=18 niveles=5 postorden=Karen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
