@@ -1,0 +1,10 @@
+
+#1 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=4 postorden=Ines pasos=3 | analisis 4 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 2.0 de 10
+#2 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#3 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#4 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#5 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#6 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#7 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#8 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=pendiente | 8.0 de 10
+#9 Maria Carolina Cobos (lista 8) | a=6 b=18 c=24 niveles=6 postorden=Luis pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
