@@ -147,8 +147,6 @@ int rutaMasCorta(Persona *actual, Persona *destino,
 /* ---------- Ejercicio 4: personas criticas (implementar) ----------
  * Guarda en criticas[] las personas criticas, en orden alfabetico.
  * Devuelve cuantas son. */
- 
-
 
 void guardarInorden(Persona *raiz, Persona *lista[], int *n) {
     if (raiz == NULL)
