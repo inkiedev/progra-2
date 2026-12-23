@@ -1,0 +1,9 @@
+
+#1 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#2 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 4.0 de 10
+#3 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=pendiente 4=pendiente 5=pendiente | 5.0 de 10
+#4 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#5 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=pendiente | 6.5 de 10
+#6 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#7 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=pendiente 5=correcto | 8.5 de 10
+#8 Bravo Pasato Josue David (lista 1) | a=22 b=22 c=12 niveles=5 postorden=Belen pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
