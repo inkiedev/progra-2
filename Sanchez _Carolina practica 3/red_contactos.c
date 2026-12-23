@@ -59,7 +59,7 @@ Persona *construirArbol(Persona *gente[], int n) {
 
 /* ---------- Ejercicio 2: difusion de un mensaje (corregir) ----------
  * Debe devolver cuantas personas reciben el mensaje, incluida p. */
- /* ---------- Ejercicio 2: difusion de un mensaje ---------- */
+
 
 int difundir(Persona *p) {
     int i, total = 1;
@@ -148,7 +148,7 @@ int rutaMasCorta(Persona *actual, Persona *destino,
  * Guarda en criticas[] las personas criticas, en orden alfabetico.
  * Devuelve cuantas son. */
  
- /* ---------- Funciones auxiliares ejercicio 4 ---------- */
+
 
 void guardarInorden(Persona *raiz, Persona *lista[], int *n) {
     if (raiz == NULL)
@@ -229,7 +229,7 @@ int personasCriticas(Persona *raiz, Persona *criticas[]) {
 /* ---------- Ejercicio 5: baja de una persona (implementar) ----------
  * Retira a la persona del arbol y del grafo, y libera su memoria.
  * Devuelve 1 si existia, 0 si no. */
- /* ---------- Funciones auxiliares ejercicio 5 ---------- */
+
 
 Persona *buscarPersona(Persona *raiz, const char *nombre) {
     int cmp;
