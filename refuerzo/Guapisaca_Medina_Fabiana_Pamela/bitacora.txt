@@ -1,0 +1,2 @@
+
+#1 Fabiana Pamela Guapisaca Medina (lista 10) | a=29 b=29 c=14 niveles=6 postorden=Mateo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
